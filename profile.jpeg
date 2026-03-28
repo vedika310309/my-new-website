@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 50%;
+            margin-top: 20px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 10px 0;
+        }
+
+        p {
+            color: #555;
+        }
+
+        .skills {
+            margin-top: 20px;
+        }
+
+        .skills span {
+            background: #333;
+            color: white;
+            padding: 5px 10px;
+            margin: 5px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Profile</h1>
+</header>
+
+<img src="C:\Users\Shree\Desktop\vedika.jpeg" alt="Profile Photo">
+
+<div class="container">
+    <h1>Vedika Shelke</h1>
+    <p>Student | Web Developer | Learner 🚀</p>
+
+    <h2>About Me</h2>
+    <p>
+        I am learning web development and building my first website using GitHub.
+    </p>
+
+    <div class="skills">
+        <h2>Skills</h2>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+    </div>
+
+    <h2>Contact</h2>
+    <p>Email:vedika31@gmail.com</p>
+</div>
+
+<footer>
+    <p>© 2026 Vedika Shelke</p>
+</footer>
+
+</body>
+</html>
